@@ -1,0 +1,19 @@
+.increment-btn {
+    background-color: blue;
+    color: white;
+    font-size: 16px;
+    text-align: center;
+    border: none;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+
+.counter-display {
+    font-weight: 600;
+    text-align: center;
+    font-size: 18px;
+}
+
+.counter-btns {
+    margin-bottom: 10px;
+}
